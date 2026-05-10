@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brat — AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top bar -->
+    <header>
+        <div>
+            <div class="logo">B R A T</div>
+            <div class="tagline">AI Assistant &mdash; fully local</div>
+        </div>
+        <button id="history-btn" class="history-btn" title="Conversation history">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span>History</span>
+        </button>
+    </header>
+
+    <!-- Centered visualizer -->
+    <div class="stage">
+        <canvas id="viz"></canvas>
+        <div id="status" class="status">Click the circle to speak</div>
+        <button id="reset-btn" class="reset-btn">New conversation</button>
+    </div>
+
+    <!-- History drawer -->
+    <div id="drawer" class="drawer">
+        <div class="drawer-header">
+            <span>Conversation History</span>
+            <button id="close-btn" class="close-btn">&times;</button>
+        </div>
+        <div id="chat" class="chat"></div>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

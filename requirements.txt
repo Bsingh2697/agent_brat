@@ -4,3 +4,6 @@ sounddevice
 scipy
 numpy
 python-dotenv
+fastapi
+uvicorn
+python-multipart
