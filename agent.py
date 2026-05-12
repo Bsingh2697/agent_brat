@@ -1,6 +1,6 @@
 import ollama
 
-MODEL = "llama3.2"
+MODEL = "qwen2.5:32b"
 
 SYSTEM_PROMPT = """You are Brat — an AI assistant modeled after JARVIS from Iron Man.
 
