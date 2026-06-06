@@ -4,17 +4,13 @@ Opens at `http://localhost:8000` in your browser.
 
 ## Every time
 
-**Terminal 1 — Start Ollama:**
-```bash
-ollama serve
-```
-
-**Terminal 2 — Start the web server:**
 ```bash
 cd /Users/bharatsingh/Desktop/AI_Agent/brat
 source venv/bin/activate
 python -m uvicorn server:app --reload
 ```
+
+> Ollama runs automatically in the background — no need to start it manually.
 
 Then open `http://localhost:8000` in your browser.
 

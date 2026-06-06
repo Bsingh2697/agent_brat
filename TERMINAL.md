@@ -2,17 +2,13 @@
 
 ## Every time
 
-**Terminal 1 — Start Ollama:**
-```bash
-ollama serve
-```
-
-**Terminal 2 — Run Brat:**
 ```bash
 cd /Users/bharatsingh/Desktop/AI_Agent/brat
 source venv/bin/activate
 python main.py
 ```
+
+> Ollama runs automatically in the background — no need to start it manually.
 
 Press `Ctrl+C` to shut down.
 
